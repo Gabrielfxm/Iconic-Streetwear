@@ -1,0 +1,9 @@
+# robots.txt para ICONIC Streetwear (RA8.2 - Configuración para Buscadores)
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+
+# Indicación para motores de búsqueda (Google, Bing, Yahoo, DuckDuckGo)
+Sitemap: https://iconic-streetwear.com/sitemap.xml
+

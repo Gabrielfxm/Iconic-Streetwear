@@ -1,0 +1,161 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ICONIC | Drops & Lanzamientos Exclusivos</title>
+  <meta name="description" content="Accede a los drops y lanzamientos de edición limitada de ICONIC antes que nadie." />
+  <meta name="keywords"
+    content="drops streetwear, lanzamientos exclusivos, edicion limitada, drop 02 urban future, ropa streetwear" />
+  <meta name="author" content="ICONIC Streetwear" />
+  <meta name="robots" content="index, follow" />
+  <meta name="googlebot" content="index, follow" />
+  <meta name="bingbot" content="index, follow" />
+  <meta property="og:title" content="ICONIC | Drops & Lanzamientos Exclusivos" />
+  <meta property="og:description" content="Lanzamientos cápsula con stock limitado por prenda." />
+  <meta property="og:image" content="../assets/logo.jpg" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#050508" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <link rel="icon" type="image/jpeg" href="../assets/logo.jpg" />
+  <link rel="shortcut icon" href="../assets/logo.jpg" />
+  <link rel="apple-touch-icon" href="../assets/logo.jpg" />
+  <link rel="stylesheet" href="../css/styles.css?v=6.3" />
+</head>
+
+<body>
+
+  <!-- NAVEGACIÓN SUPERIOR (HEADER) -->
+  <header class="navbar-header">
+    <nav class="navbar">
+      <a href="home.html" class="logo-link" title="Volver al Inicio">
+        <img src="../assets/logo.jpg" alt="ICONIC Logo" class="nav-logo" />
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="home.html" class="nav-item">Inicio</a></li>
+        <li><a href="catalogo.html" class="nav-item">Catálogo</a></li>
+        <li><a href="drops.html" class="nav-item active">Drops</a></li>
+        <li><a href="quienes-somos.html" class="nav-item">Quiénes Somos</a></li>
+        <li><a href="mis-pedidos.html" class="nav-item">Mis Pedidos</a></li>
+        <li><a href="contacto.html" class="nav-item">Contacto</a></li>
+      </ul>
+
+      <a href="carrito.html" class="cart-indicator" id="nav-cart-btn" title="Ver Carrito de Compras">
+        <span class="cart-icon"><img
+            src="https://cdn.jsdelivr.net/npm/emoji-datasource-apple@15.0.1/img/apple/64/1f6d2.png" alt="Carrito"
+            class="apple-icon-sm" /></span>
+        <span id="cart-count" class="cart-count">0</span>
+      </a>
+    </nav>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL: EDITORIAL DROP SHOWCASE -->
+  <main class="page-container drop-editorial-page">
+
+    <section class="drop-poster-section">
+      <div class="drop-poster-container">
+
+        <!-- HEADER EDITORIAL DEL DROP (ESTILO STREETWEAR MINIMALISTA) -->
+        <div class="drop-editorial-header">
+          <span class="drop-live-indicator"><span class="live-dot"></span> ONLINE NOW</span>
+          <h1 class="drop-hero-headline">NEW DROP</h1>
+          <p class="drop-hero-subheadline">DROP 02 — URBAN ARCHIVE CAPSULE</p>
+        </div>
+
+        <!-- HERO GARMENT SHOWCASE (CENTRO DEL POSTER) -->
+        <div class="drop-hero-stage">
+          <div class="drop-garment-frame">
+            <img src="../assets/polera-seraphim-black.jpg" alt="BITD Vintage T-Shirt Iconic" class="drop-hero-img"
+              id="drop-hero-image" />
+            <div class="drop-garment-glow"></div>
+          </div>
+
+          <!-- BOTÓN RÁPIDO DE COMPRA / CATÁLOGO -->
+          <div class="drop-action-wrapper">
+            <a href="catalogo.html" class="btn btn-primary drop-cta-btn">
+              EXPLORAR EN CATÁLOGO &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- FOOTER EDITORIAL DE PRENDA (INSPIRACIÓN EXACTA DEL DROP POSTER) -->
+        <div class="drop-editorial-footer">
+          <h2 class="drop-item-title">BITD VINTAGE T-SHIRT</h2>
+          <p class="drop-item-specs">OVERSIZED / BOXY FIT / DROPPED SHOULDER</p>
+          <p class="drop-item-rights">ALL RIGHTS RESERVED. ICONIC.DO • HEAVYWEIGHT 280G</p>
+        </div>
+
+        <!-- TEMPORIZADOR REGRESIVO MINIMALISTA -->
+        <div class="drop-timer-wrapper">
+          <span class="drop-timer-tag">CIERRE DE CÁPSULA LIMITADA</span>
+          <div class="countdown-container" id="countdown" data-target="">
+            <div class="time-unit"><span id="days">00</span><small>DÍAS</small></div>
+            <div class="time-unit"><span id="hours">00</span><small>HORAS</small></div>
+            <div class="time-unit"><span id="minutes">05</span><small>MIN</small></div>
+            <div class="time-unit"><span id="seconds">10</span><small>SEG</small></div>
+          </div>
+
+          <div id="drop-live-msg" class="drop-live-msg hidden">
+            ¡EL DROP YA ESTÁ DISPONIBLE! 🔥
+          </div>
+        </div>
+
+        <!-- FORMULARIO DE ACCESO VIP -->
+        <div class="drop-vip-wrapper">
+          <form class="vip-form" id="vip-form">
+            <p class="vip-notice">Recibe notificación instantánea 15 minutos antes del próximo release:</p>
+            <div class="form-group-row">
+              <input type="email" class="form-input" placeholder="Tu correo electrónico..." required />
+              <button type="submit" class="btn btn-primary">
+                ACCESO VIP 🚀
+              </button>
+            </div>
+            <p id="vip-success-msg" class="vip-success-msg hidden">
+              ¡Te has registrado con éxito para el acceso anticipado! 🎉
+            </p>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="main-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <img src="../assets/logo.jpg" alt="ICONIC Logo" class="footer-logo" />
+        <p>ICONIC — Marca de Moda Urbana & Streetwear Exclusivo.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="home.html">Inicio</a></li>
+          <li><a href="catalogo.html">Catálogo</a></li>
+          <li><a href="drops.html">Drops</a></li>
+          <li><a href="quienes-somos.html">Quiénes Somos</a></li>
+          <li><a href="mis-pedidos.html">Mis Pedidos</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-info">
+        <h4>Información</h4>
+        <p>© 2026 ICONIC. Todos los derechos reservados.</p>
+        <p>Diseñado para la cultura urbana • República Dominicana 🇩🇴</p>
+        <p style="margin-top: 10px;">
+          <a href="#visor-hd" class="footer-debug-link open-lightbox-trigger">🖼️ Visor de Fotos HD</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/supabase-config.js?v=6.3"></script>
+  <script src="../js/app.js?v=6.3"></script>
+</body>
+
+</html>

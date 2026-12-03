@@ -1,0 +1,141 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ICONIC | Mis Pedidos & Rastreo</title>
+  <meta name="description"
+    content="Revisa el historial de tus compras realizadas en ICONIC y consulta el estado de tus envíos por código de orden." />
+  <meta name="keywords"
+    content="mis pedidos iconic, historial compras streetwear, rastreo envios republica dominicana" />
+  <meta name="author" content="ICONIC Streetwear" />
+  <meta name="robots" content="index, follow" />
+  <meta name="googlebot" content="index, follow" />
+  <meta name="bingbot" content="index, follow" />
+  <meta property="og:title" content="ICONIC | Mis Pedidos & Rastreo" />
+  <meta property="og:description"
+    content="Consulta el registro de tus compras y rastrea tus pedidos ICONIC en tiempo real." />
+  <meta property="og:image" content="../assets/logo.jpg" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#050508" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <link rel="icon" type="image/jpeg" href="../assets/logo.jpg" />
+  <link rel="shortcut icon" href="../assets/logo.jpg" />
+  <link rel="apple-touch-icon" href="../assets/logo.jpg" />
+  <link rel="stylesheet" href="../css/styles.css?v=6.3" />
+</head>
+
+<body>
+
+  <!-- NAVEGACIÓN SUPERIOR (HEADER) -->
+  <header class="navbar-header">
+    <nav class="navbar">
+      <a href="home.html" class="logo-link" title="Volver al Inicio">
+        <img src="../assets/logo.jpg" alt="ICONIC Logo" class="nav-logo" />
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="home.html" class="nav-item">Inicio</a></li>
+        <li><a href="catalogo.html" class="nav-item">Catálogo</a></li>
+        <li><a href="drops.html" class="nav-item">Drops</a></li>
+        <li><a href="quienes-somos.html" class="nav-item">Quiénes Somos</a></li>
+        <li><a href="mis-pedidos.html" class="nav-item active">Mis Pedidos</a></li>
+        <li><a href="contacto.html" class="nav-item">Contacto</a></li>
+      </ul>
+
+      <a href="carrito.html" class="cart-indicator" id="nav-cart-btn" title="Ver Carrito de Compras">
+        <span class="cart-icon">
+          <img src="https://cdn.jsdelivr.net/npm/emoji-datasource-apple@15.0.1/img/apple/64/1f6d2.png" alt="Carrito"
+            class="apple-icon-sm" />
+        </span>
+        <span id="cart-count" class="cart-count">0</span>
+      </a>
+    </nav>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="page-container">
+
+    <!-- HEADER DE PÁGINA -->
+    <section class="page-header-banner">
+      <span class="section-subtitle">HISTORIAL & SEGUIMIENTO</span>
+      <h1 class="page-header-title">MIS PEDIDOS</h1>
+      <p class="page-header-desc">Aquí quedan registradas automáticamente todas las prendas que has comprado y puedes rastrear cualquier orden por su código.</p>
+      <div class="title-underline"></div>
+    </section>
+
+    <!-- CONSULTA / RASTREO DE ENVÍOS POR CÓDIGO -->
+    <section class="section-container" id="rastreo-envios" style="padding-top: 40px; padding-bottom: 30px;">
+      <div class="tracking-card">
+        <div class="tracking-card-head">
+          <h3>Rastrear Pedido por Código</h3>
+          <p>Ingresa tu código de orden (ejemplo: <code>ICN-8392</code>) para consultar su estado en vivo.</p>
+        </div>
+        <form id="order-tracking-form" class="tracking-form" novalidate>
+          <input type="text" id="tracking-code-input" class="form-input-full tracking-input"
+            placeholder="Código de orden (Ej: ICN-8392)" autocomplete="off" aria-label="Código de orden" />
+          <button type="submit" class="btn btn-primary tracking-submit-btn" id="tracking-submit-btn">
+            CONSULTAR PEDIDO
+          </button>
+        </form>
+        <div id="tracking-result" class="tracking-result hidden" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- HISTORIAL DE COMPRAS REALIZADAS -->
+    <section class="section-container" id="historial-pedidos" style="padding-top: 20px;">
+      <div class="orders-history-header">
+        <div>
+          <span class="section-subtitle" style="margin-bottom: 4px;">REGISTRO AUTOMÁTICO</span>
+          <h2 class="section-title" style="font-size: clamp(1.5rem, 3vw, 2.1rem);">COMPRAS REALIZADAS</h2>
+        </div>
+        <button type="button" id="clear-orders-history-btn" class="btn btn-secondary hidden"
+          style="padding: 10px 18px; font-size: 0.76rem; border-radius: 14px;">
+          Limpiar historial
+        </button>
+      </div>
+
+      <div id="my-orders-list" class="my-orders-list">
+        <!-- Renderizado dinámico desde app.js -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="main-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <img src="../assets/logo.jpg" alt="ICONIC Logo" class="footer-logo" />
+        <p>ICONIC — Marca de Moda Urbana & Streetwear Exclusivo.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="home.html">Inicio</a></li>
+          <li><a href="catalogo.html">Catálogo</a></li>
+          <li><a href="drops.html">Drops</a></li>
+          <li><a href="quienes-somos.html">Quiénes Somos</a></li>
+          <li><a href="mis-pedidos.html">Mis Pedidos</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-info">
+        <h4>Información</h4>
+        <p>© 2026 ICONIC. Todos los derechos reservados.</p>
+        <p>Diseñado para la cultura urbana • República Dominicana 🇩🇴</p>
+        <p style="margin-top: 10px;">
+          <a href="#visor-hd" class="footer-debug-link open-lightbox-trigger">🖼️ Visor de Fotos HD</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/supabase-config.js?v=6.3"></script>
+  <script src="../js/app.js?v=6.3"></script>
+</body>
+
+</html>

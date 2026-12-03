@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Abrir ICONIC (Bienvenida - index.html)",
+            "file": "${workspaceFolder}/index.html"
+        },
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Abrir Inicio Directo (home.html)",
+            "file": "${workspaceFolder}/pages/home.html"
+        }
+    ]
+}

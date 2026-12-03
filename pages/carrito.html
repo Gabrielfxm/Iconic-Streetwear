@@ -1,0 +1,116 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ICONIC | Tu Carrito de Compras</title>
+  <meta name="description"
+    content="Revisa las prendas de tu bolsa de compras ICONIC, gestiona cantidades y finaliza tu pedido de moda urbana." />
+  <meta name="keywords" content="carrito de compras, checkout streetwear, bolsa compras iconic, pedido moda urbana" />
+  <meta name="author" content="ICONIC Streetwear" />
+  <meta name="robots" content="noindex, follow" />
+  <meta property="og:title" content="ICONIC | Tu Carrito de Compras" />
+  <meta property="og:description"
+    content="Gestiona tus prendas seleccionadas y finaliza tu pedido directamente por WhatsApp." />
+  <meta property="og:image" content="../assets/logo.jpg" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="theme-color" content="#050508" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <link rel="icon" type="image/jpeg" href="../assets/logo.jpg" />
+  <link rel="shortcut icon" href="../assets/logo.jpg" />
+  <link rel="apple-touch-icon" href="../assets/logo.jpg" />
+  <link rel="stylesheet" href="../css/styles.css?v=6.3" />
+</head>
+
+<body>
+
+  <!-- NAVEGACIÓN SUPERIOR (HEADER) -->
+  <header class="navbar-header">
+    <nav class="navbar">
+      <a href="home.html" class="logo-link" title="Volver al Inicio">
+        <img src="../assets/logo.jpg" alt="ICONIC Logo" class="nav-logo" />
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="home.html" class="nav-item">Inicio</a></li>
+        <li><a href="catalogo.html" class="nav-item">Catálogo</a></li>
+        <li><a href="drops.html" class="nav-item">Drops</a></li>
+        <li><a href="quienes-somos.html" class="nav-item">Quiénes Somos</a></li>
+        <li><a href="mis-pedidos.html" class="nav-item">Mis Pedidos</a></li>
+        <li><a href="contacto.html" class="nav-item">Contacto</a></li>
+      </ul>
+
+      <a href="carrito.html" class="cart-indicator active" id="nav-cart-btn" title="Ver Carrito de Compras">
+        <span class="cart-icon"><img
+            src="https://cdn.jsdelivr.net/npm/emoji-datasource-apple@15.0.1/img/apple/64/1f6d2.png" alt="Carrito"
+            class="apple-icon-sm" /></span>
+        <span id="cart-count" class="cart-count">0</span>
+      </a>
+    </nav>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="page-container">
+
+    <!-- HEADER DE PÁGINA -->
+    <section class="page-header-banner">
+      <span class="section-subtitle">ORDEN STREETWEAR</span>
+      <h1 class="page-header-title">TU BOLSA DE COMPRA</h1>
+      <p class="page-header-desc">Revisa tus prendas seleccionadas, modifica cantidades o elimina productos antes de
+        pagar.</p>
+      <div class="title-underline"></div>
+    </section>
+
+    <!-- WRAPPER DEL CARRITO -->
+    <div class="cart-page-wrapper">
+      <div class="cart-page-layout" id="cart-page-layout">
+        <!-- COLUMNA IZQUIERDA: LISTA DE PRODUCTOS -->
+        <div class="cart-page-items-col" id="cart-page-items-container">
+          <!-- Renderizado dinámico desde app.js -->
+        </div>
+
+        <!-- COLUMNA DERECHA: RESUMEN DE COMPRA Y TOTALES -->
+        <div class="cart-page-summary-col-wrapper" id="cart-page-summary-container">
+          <!-- Renderizado dinámico desde app.js -->
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="main-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <img src="../assets/logo.jpg" alt="ICONIC Logo" class="footer-logo" />
+        <p>ICONIC — Marca de Moda Urbana & Streetwear Exclusivo.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="home.html">Inicio</a></li>
+          <li><a href="catalogo.html">Catálogo</a></li>
+          <li><a href="drops.html">Drops</a></li>
+          <li><a href="quienes-somos.html">Quiénes Somos</a></li>
+          <li><a href="mis-pedidos.html">Mis Pedidos</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-info">
+        <h4>Información</h4>
+        <p>© 2026 ICONIC. Todos los derechos reservados.</p>
+        <p>Diseñado para la cultura urbana • República Dominicana 🇩🇴</p>
+        <p style="margin-top: 10px;">
+          </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/supabase-config.js?v=6.3"></script>
+  <script src="../js/app.js?v=6.3"></script>
+</body>
+
+</html>

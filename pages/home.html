@@ -1,0 +1,772 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ICONIC | Inicio - Moda Urbana & Streetwear</title>
+  <meta name="description"
+    content="Bienvenido a ICONIC: firma independiente de moda urbana y streetwear. Explora nuestras colecciones exclusivas." />
+  <meta name="keywords"
+    content="moda urbana, streetwear dominicano, hoodies oversized, poleras heavy, iconic fashion, drop 01" />
+  <meta name="author" content="ICONIC Streetwear" />
+  <meta name="robots" content="index, follow" />
+  <meta name="googlebot" content="index, follow" />
+  <meta name="bingbot" content="index, follow" />
+  <meta property="og:title" content="ICONIC | Moda Urbana & Streetwear" />
+  <meta property="og:description"
+    content="Siluetas oversized y algodón Heavyweight diseñadas para la cultura urbana." />
+  <meta property="og:image" content="../assets/logo.jpg" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#050508" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <link rel="icon" type="image/jpeg" href="../assets/logo.jpg" />
+  <link rel="shortcut icon" href="../assets/logo.jpg" />
+  <link rel="apple-touch-icon" href="../assets/logo.jpg" />
+  <link rel="stylesheet" href="../css/styles.css?v=6.3" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ClothingStore",
+    "name": "ICONIC Streetwear",
+    "description": "Firma independiente de moda urbana y streetwear oversized en algodón Heavyweight 420g.",
+    "image": "../assets/logo.jpg",
+    "areaServed": "DO",
+    "priceRange": "RD$ 1,650 - RD$ 3,650"
+  }
+  </script>
+</head>
+
+<body>
+
+  <!-- NAVEGACIÓN SUPERIOR (HEADER) -->
+  <header class="navbar-header">
+    <nav class="navbar">
+      <!-- Logo con enlace a home.html -->
+      <a href="home.html" class="logo-link" title="Volver al Inicio">
+        <img src="../assets/logo.jpg" alt="ICONIC Logo" class="nav-logo" />
+      </a>
+
+      <!-- Menú de Navegación -->
+      <ul class="nav-links">
+        <li><a href="home.html" class="nav-item active">Inicio</a></li>
+        <li><a href="catalogo.html" class="nav-item">Catálogo</a></li>
+        <li><a href="drops.html" class="nav-item">Drops</a></li>
+        <li><a href="quienes-somos.html" class="nav-item">Quiénes Somos</a></li>
+        <li><a href="mis-pedidos.html" class="nav-item">Mis Pedidos</a></li>
+        <li><a href="contacto.html" class="nav-item">Contacto</a></li>
+      </ul>
+
+      <!-- Carrito indicador flotante -->
+      <a href="carrito.html" class="cart-indicator" id="nav-cart-btn" title="Ver Carrito de Compras">
+        <span class="cart-icon">
+          <img src="https://cdn.jsdelivr.net/npm/emoji-datasource-apple@15.0.1/img/apple/64/1f6d2.png" alt="Carrito"
+            class="apple-icon-sm" />
+        </span>
+        <span id="cart-count" class="cart-count">0</span>
+      </a>
+    </nav>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL DE HOME -->
+  <main id="home-page" class="page-container">
+
+    <!-- 1. SECCIÓN HERO / PORTADA PRINCIPAL -->
+    <section class="hero-section">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <span class="hero-badge">DROP 01 • COLECCIÓN OTOÑO 2026</span>
+        <h1 class="hero-title">ICONIC STREETWEAR</h1>
+        <p class="hero-description">
+          Siluetas <strong>oversized</strong> y confección en algodón <strong>Heavyweight 420g</strong> diseñadas para
+          la cultura urbana. Ediciones limitadas con identidad propia.
+        </p>
+        <div class="hero-actions">
+          <a href="catalogo.html" class="btn btn-primary">VER CATÁLOGO COMPLETO</a>
+          <a href="#lookbook" class="btn btn-secondary">EDITORIAL LOOKBOOK</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. TIRA DE DESTACADOS Y BENEFICIOS DE MARCA -->
+    <section class="features-bar">
+      <div class="feature-item">
+        <span class="feature-icon">
+          <img src="https://cdn.jsdelivr.net/npm/emoji-datasource-apple@15.0.1/img/apple/64/1f9f5.png" alt="Algodón"
+            class="apple-icon" />
+        </span>
+        <div class="feature-text">
+          <h4>Algodón Heavyweight</h4>
+          <p>420g de alto gramaje y estructura</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <span class="feature-icon">
+          <img src="https://cdn.jsdelivr.net/npm/emoji-datasource-apple@15.0.1/img/apple/64/26a1.png" alt="Exclusivo"
+            class="apple-icon" />
+        </span>
+        <div class="feature-text">
+          <h4>Ediciones Limitadas</h4>
+          <p>Lotes cápsula sin reposición masiva</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <span class="feature-icon">
+          <img src="https://cdn.jsdelivr.net/npm/emoji-datasource-apple@15.0.1/img/apple/64/1f4e6.png" alt="Envíos"
+            class="apple-icon" />
+        </span>
+        <div class="feature-text">
+          <h4>Envíos a Toda Rep. Dominicana</h4>
+          <p>Despacho express a todo el país y seguimiento</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <span class="feature-icon">
+          <img src="https://cdn.jsdelivr.net/npm/emoji-datasource-apple@15.0.1/img/apple/64/1f525.png" alt="Corte"
+            class="apple-icon" />
+        </span>
+        <div class="feature-text">
+          <h4>Corte Boxy & Oversized</h4>
+          <p>Caída y calce urbano auténtico</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PRENDAS DESTACADAS / BEST SELLERS (DIRECTO AL PRODUCTO) -->
+    <section class="section-container" style="padding-top: 60px;">
+      <div class="section-header text-center">
+        <span class="section-subtitle">SELECCIÓN EXCLUSIVA</span>
+        <h2 class="section-title">LO MÁS VENDIDO</h2>
+        <div class="title-underline"></div>
+        <p class="section-description">Haz clic en cualquier prenda para elegir tu talla, color y añadirla directamente
+          a tu bolsa.</p>
+      </div>
+
+      <div class="catalog-empty-grid">
+
+        <!-- PRODUCTO 1: HOODIE HEAVYWEIGHT FALL -->
+        <div class="catalog-item product-card clickable-product" data-category="hoodies" data-id="hoodie-fall"
+          data-title='HOODIE "FALL" ICARUS' data-category-name="HOODIES" data-price="RD$ 3,250"
+          data-img="../assets/hoodie-fall.png" data-specs="Algodón Heavyweight 420g • Graphic Print"
+          data-desc="Capucha con forro doble, hombros caídos y corte oversized streetwear. Confeccionado en felpa de algodón de alto gramaje con estampado serigráfico Icarus."
+          data-colors='[{"name":"Negro Lavado","hex":"#18181a"},{"name":"Gris Oscuro","hex":"#333338"}]'
+          data-sizes='["S","M","L","XL","XXL"]'>
+          <span class="item-badge">DESTACADO</span>
+          <div class="item-visual hoodie-bg">
+            <img src="../assets/hoodie-fall.png" alt="Hoodie Heavyweight FALL Icarus" class="catalog-product-img" />
+          </div>
+          <div class="item-details">
+            <span class="item-category">HOODIES</span>
+            <h3 class="item-title">HOODIE "FALL" ICARUS</h3>
+            <p class="item-specs">Algodón Heavyweight 420g • Graphic Print</p>
+            <div class="item-action-prompt">
+              <span class="item-price">RD$ 3,250</span>
+              <span class="view-product-btn">Ver Prenda &rarr;</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PRODUCTO 2: HOODIE HEAVYWEIGHT SERAPHIM -->
+        <div class="catalog-item product-card clickable-product" data-category="hoodies" data-id="hoodie-seraphim"
+          data-title='HOODIE "SERAPHIM" ANGEL' data-category-name="HOODIES" data-price="RD$ 3,450"
+          data-img="../assets/hoodie-seraphim.jpg" data-specs="Algodón Heavyweight 450g • Seraphim Art"
+          data-desc="Sudadera premium en felpa pesada de 450g con acabado vintage mineral wash. Estampado serigráfico de alta definición del ángel Serafín de seis alas con detalles en rojo carmesí y texto sagrado."
+          data-colors='[{"name":"Negro Deslavado","hex":"#1c1c1f"},{"name":"Gris Grafito","hex":"#2a2a30"}]'
+          data-sizes='["S","M","L","XL","XXL"]'>
+          <span class="item-badge">NUEVO DROP</span>
+          <div class="item-visual hoodie-bg">
+            <img src="../assets/hoodie-seraphim.jpg" alt="Hoodie Seraphim Angel" class="catalog-product-img" />
+          </div>
+          <div class="item-details">
+            <span class="item-category">HOODIES</span>
+            <h3 class="item-title">HOODIE "SERAPHIM"</h3>
+            <p class="item-specs">Algodón 450g • Seraphim Print</p>
+            <div class="item-action-prompt">
+              <span class="item-price">RD$ 3,450</span>
+              <span class="view-product-btn">Ver Prenda &rarr;</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PRODUCTO 3: POLERA OVERSIZED SERAPHIM GOTHIC -->
+        <div class="catalog-item product-card clickable-product" data-category="poleras" data-id="polera-seraphim-black"
+          data-title='POLERA OVERSIZED "SERAPHIM GOTHIC"' data-category-name="POLERAS" data-price="RD$ 1,750"
+          data-img="../assets/polera-seraphim-black.jpg"
+          data-specs="Heavyweight Cotton 260g • Seraphim Halo Print • Boxy Fit"
+          data-desc="Corte boxy contemporáneo con hombros caídos y cuello cerrado en canalé grueso de 3cm. Serigrafía de alta definición del ángel Serafín con halo rojo carmesí y tipografía gótica ICONIC en blanco craquelado."
+          data-colors='[{"name":"Washed Black","hex":"#18181a"},{"name":"Vintage Charcoal","hex":"#26262a"}]'
+          data-sizes='["S","M","L","XL","XXL"]'>
+          <span class="item-badge">HOT DROP</span>
+          <div class="item-visual polera-bg">
+            <img src="../assets/polera-seraphim-black.jpg" alt="Polera Oversized Seraphim Gothic"
+              class="catalog-product-img" />
+          </div>
+          <div class="item-details">
+            <span class="item-category">POLERAS</span>
+            <h3 class="item-title">POLERA "SERAPHIM GOTHIC"</h3>
+            <p class="item-specs">Algodón 260g • Boxy Fit • Halo Rojo</p>
+            <div class="item-action-prompt">
+              <span class="item-price">RD$ 1,750</span>
+              <span class="view-product-btn">Ver Prenda &rarr;</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PRODUCTO 4: ZIP HOODIE MOONLIES UFO -->
+        <div class="catalog-item product-card clickable-product" data-category="hoodies" data-id="zip-hoodie-moonlies"
+          data-title='ZIP HOODIE "MOONLIES UFO"' data-category-name="HOODIES" data-price="RD$ 3,650"
+          data-img="../assets/hoodie-moonlies-ufo.jpg"
+          data-specs="Heavy French Terry 460g • Cierre Metálico YKK • Print Neón"
+          data-desc="Chaqueta hoodie con cremallera frontal completa YKK de acero pulido y corte oversize estructurado. Confeccionada en algodón pesado de 460 gramos con tacto cepillado. Estampado sci-fi cósmico en tonos neón de alta durabilidad."
+          data-colors='[{"name":"Washed Black","hex":"#1c1c1f"},{"name":"Dark Slate","hex":"#2e3138"}]'
+          data-sizes='["S","M","L","XL"]'>
+          <span class="item-badge" style="background: linear-gradient(135deg, #e60026, #800010); color: #fff;">EXCLUSIVE
+            DROP</span>
+          <div class="item-visual hoodie-bg">
+            <img src="../assets/hoodie-moonlies-ufo.jpg" alt="Zip Hoodie Moonlies UFO" class="catalog-product-img" />
+          </div>
+          <div class="item-details">
+            <span class="item-category">HOODIES • EXCLUSIVO</span>
+            <h3 class="item-title">ZIP HOODIE "MOONLIES UFO"</h3>
+            <p class="item-specs">French Terry 460g • YKK • Print Neón</p>
+            <div class="item-action-prompt">
+              <span class="item-price">RD$ 3,650</span>
+              <span class="view-product-btn">Ver Prenda &rarr;</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PRODUCTO 5: PANTALÓN CARGO TACTICAL PARACHUTE -->
+        <div class="catalog-item product-card clickable-product" data-category="pantalones"
+          data-id="pantalon-cargo-tactical" data-title='PANTALÓN CARGO "TACTICAL PARACHUTE"'
+          data-category-name="PANTALONES" data-price="RD$ 3,150" data-img="../assets/pantalon-cargo-tactical.jpg"
+          data-specs="Nylon Ripstop & Algodón • Bolsillos 3D • Hebillas"
+          data-desc="Pantalón cargo paracaídas técnico de corte holgado. Equipado con múltiples bolsillos tridimensionales con cremalleras estancas, correas tácticas ajustables con hebillas de liberación rápida y ajustadores elásticos en los tobillos."
+          data-colors='[{"name":"Tech Black","hex":"#121316"}]' data-sizes='["S","M","L","XL"]'>
+          <span class="item-badge">TECHWEAR</span>
+          <div class="item-visual cargo-bg">
+            <img src="../assets/pantalon-cargo-tactical.jpg" alt="Pantalón Cargo Tactical Parachute"
+              class="catalog-product-img" />
+          </div>
+          <div class="item-details">
+            <span class="item-category">PANTALONES</span>
+            <h3 class="item-title">CARGO "TACTICAL PARACHUTE"</h3>
+            <p class="item-specs">Ripstop • Bolsillos 3D • Hebillas Tech</p>
+            <div class="item-action-prompt">
+              <span class="item-price">RD$ 3,150</span>
+              <span class="view-product-btn">Ver Prenda &rarr;</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PRODUCTO 6: HOODIE SP5DER CYBER BONE -->
+        <div class="catalog-item product-card clickable-product" data-category="hoodies" data-id="hoodie-spider-cyber"
+          data-title='HOODIE "SP5DER CYBER" BONE' data-category-name="HOODIES" data-price="RD$ 3,450"
+          data-img="../assets/hoodie-spider-white.jpg" data-specs="French Terry 450g • Chrome Tribal & Spider"
+          data-desc="Hoodie de silueta boxy en felpa gruesa color blanco hueso (bone white). Gráfico frontal y posterior de llamas tribales cromadas en rosa metálico con araña negra en serigrafía craquelada."
+          data-colors='[{"name":"Blanco Hueso","hex":"#f2efe9"}]' data-sizes='["S","M","L","XL","XXL"]'>
+          <span class="item-badge">HOT</span>
+          <div class="item-visual hoodie-bg">
+            <img src="../assets/hoodie-spider-white.jpg" alt="Hoodie Sp5der Cyber Bone" class="catalog-product-img" />
+          </div>
+          <div class="item-details">
+            <span class="item-category">HOODIES</span>
+            <h3 class="item-title">HOODIE "SP5DER CYBER"</h3>
+            <p class="item-specs">French Terry 450g • Pink Flame & Spider</p>
+            <div class="item-action-prompt">
+              <span class="item-price">RD$ 3,450</span>
+              <span class="view-product-btn">Ver Prenda &rarr;</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PRODUCTO 7: PANTALÓN BAGGY LETRAS PINK TRIBAL (NEGRO) -->
+        <div class="catalog-item product-card clickable-product" data-category="pantalones"
+          data-id="pantalon-baggy-letras-pink" data-title='PANTALÓN BAGGY "LETRAS PINK"' data-category-name="PANTALONES"
+          data-price="RD$ 2,850" data-img="../assets/pantalon-baggy-letras-pink.jpg"
+          data-specs="Heavyweight 420g • Pink Tribal"
+          data-desc="Pantalón wide-leg en algodón negro vintage lavado. Gráfico calligraffiti tribal rosado neón serigrafiado en cadera y muslo, tiro medio con cintura elástica ajustable."
+          data-colors='[{"name":"Negro Lavado","hex":"#222226"}]' data-sizes='["S","M","L","XL"]'>
+          <span class="item-badge">EDICIÓN LIMITADA</span>
+          <div class="item-visual cargo-bg">
+            <img src="../assets/pantalon-baggy-letras-pink.jpg" alt="Pantalón Baggy Letras Pink"
+              class="catalog-product-img" />
+          </div>
+          <div class="item-details">
+            <span class="item-category">PANTALONES</span>
+            <h3 class="item-title">BAGGY "LETRAS PINK"</h3>
+            <p class="item-specs">Wide-Leg 420g • Pink Tribal Calligraphy</p>
+            <div class="item-action-prompt">
+              <span class="item-price">RD$ 2,850</span>
+              <span class="view-product-btn">Ver Prenda &rarr;</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PRODUCTO 8: POLERA OVERSIZED SP5DER CYBER FLAME -->
+        <div class="catalog-item product-card clickable-product" data-category="poleras" data-id="polera-spider-flame"
+          data-title='POLERA OVERSIZED "SP5DER CYBER FLAME"' data-category-name="POLERAS" data-price="RD$ 1,750"
+          data-img="../assets/polera-spider-flame.jpg" data-specs="Algodón Peinado 260g • Chrome Spider & Pink Flame"
+          data-desc="Silueta streetwear holgada confeccionada en algodón lavado vintage color carbón. Telaraña central en tintas cromadas reflectantes con llamas tribales en tono rosa neón y tipografía punk High-Voltage."
+          data-colors='[{"name":"Charcoal Grey","hex":"#252528"}]' data-sizes='["S","M","L","XL","XXL"]'>
+          <span class="item-badge">EDICIÓN LIMITADA</span>
+          <div class="item-visual polera-bg">
+            <img src="../assets/polera-spider-flame.jpg" alt="Polera Oversized Sp5der Cyber Flame"
+              class="catalog-product-img" />
+          </div>
+          <div class="item-details">
+            <span class="item-category">POLERAS</span>
+            <h3 class="item-title">POLERA "SP5DER FLAME"</h3>
+            <p class="item-specs">Algodón 260g • Chrome & Neon Pink</p>
+            <div class="item-action-prompt">
+              <span class="item-price">RD$ 1,750</span>
+              <span class="view-product-btn">Ver Prenda &rarr;</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="text-center" style="margin-top: 45px;">
+        <a href="catalogo.html" class="btn btn-primary" style="padding: 16px 36px; border-radius: 25px;">
+          VER TODO EL CATÁLOGO (16 PRENDAS) &rarr;
+        </a>
+      </div>
+    </section>
+
+    <!-- 4. SECCIÓN LOOKBOOK "SHOP THE LOOK" -->
+    <section class="lookbook-section" id="lookbook">
+      <div class="section-header text-center">
+        <span class="section-subtitle">EDITORIAL URBANO</span>
+        <h2 class="section-title">SHOP THE LOOK</h2>
+        <div class="title-underline"></div>
+        <p class="section-description">Combinaciones exclusivas curadas por ICONIC para elevar tu estilo en la calle.
+        </p>
+      </div>
+
+      <div class="lookbook-grid">
+        <!-- LOOK 01 -->
+        <div class="lookbook-card">
+          <div class="lookbook-bg-art">
+            <img src="https://cdn.jsdelivr.net/npm/emoji-datasource-apple@15.0.1/img/apple/64/1f9e5.png"
+              alt="Look Shadow" style="width: 120px; opacity: 0.18;" loading="lazy" decoding="async" />
+          </div>
+          <div class="lookbook-card-content">
+            <span class="lookbook-badge">OUTFIT COMPLETO</span>
+            <h3 class="lookbook-title">THE MIDNIGHT SHADOW</h3>
+            <p class="lookbook-items-list">
+              • Hoodie "FALL" Icarus (Negro)<br />
+              • Pantalón Cargo "Shadow"<br />
+              • Polera "Seraphim Gothic"
+            </p>
+            <a href="catalogo.html" class="lookbook-action-btn">
+              VER PRENDAS EN CATÁLOGO &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- LOOK 02 -->
+        <div class="lookbook-card">
+          <div class="lookbook-bg-art">
+            <img src="https://cdn.jsdelivr.net/npm/emoji-datasource-apple@15.0.1/img/apple/64/1f455.png" alt="Look Raw"
+              style="width: 120px; opacity: 0.18;" loading="lazy" decoding="async" />
+          </div>
+          <div class="lookbook-card-content">
+            <span class="lookbook-badge">BOXY VINTAGE</span>
+            <h3 class="lookbook-title">ACID ARCHIVE FIT</h3>
+            <p class="lookbook-items-list">
+              • Polera Acid Wash "Retro"<br />
+              • Jogger Minimal "Nightrun"<br />
+              • Zip Hoodie "Moonlies UFO"
+            </p>
+            <a href="catalogo.html" class="lookbook-action-btn">
+              VER PRENDAS EN CATÁLOGO &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- LOOK 03 -->
+        <div class="lookbook-card">
+          <div class="lookbook-bg-art">
+            <img src="https://cdn.jsdelivr.net/npm/emoji-datasource-apple@15.0.1/img/apple/64/1f9e5.png" alt="Look Tech"
+              style="width: 120px; opacity: 0.18;" loading="lazy" decoding="async" />
+          </div>
+          <div class="lookbook-card-content">
+            <span class="lookbook-badge">TECH STREET</span>
+            <h3 class="lookbook-title">STORM SHELL UTILITY</h3>
+            <p class="lookbook-items-list">
+              • Windbreaker "Storm Shell"<br />
+              • Pantalón Cargo "Tactical Parachute"<br />
+              • Polera "Sp5der Flame"
+            </p>
+            <a href="catalogo.html" class="lookbook-action-btn">
+              VER PRENDAS EN CATÁLOGO &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.1 SECCIÓN MULTIMEDIA: VISOR DE VIDEOS -->
+    <section class="section-container video-campaign-section" id="video-spot">
+      <div class="section-header text-center">
+        <span class="section-subtitle">REPRODUCTOR MULTIMEDIA</span>
+        <h2 class="section-title">VISOR DE VIDEOS</h2>
+        <div class="title-underline"></div>
+        <p class="section-description">
+          Reproduce el video oficial o inserta cualquier enlace de YouTube directamente en el visor.
+        </p>
+      </div>
+
+      <div class="video-player-card" id="video-player-card" data-default-youtube="">
+        <div class="video-wrapper" id="video-wrapper">
+          <!-- Reproductor HTML5 (por defecto o archivos locales) -->
+          <video id="campaign-video" class="responsive-video" controls playsinline poster="../assets/hoodie-seraphim.jpg"
+            preload="metadata">
+            <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+              type="video/mp4" />
+            <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.webm"
+              type="video/webm" />
+            Tu navegador no soporta la reproducción de video HTML5.
+          </video>
+
+          <!-- Reproductor YouTube embebido (se activa al insertar URL de YouTube) -->
+          <iframe id="campaign-youtube-frame" class="video-youtube-iframe hidden" src=""
+            title="VISOR DE VIDEOS — ICONIC (YouTube)"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+          <!-- Vista previa inteligente cuando se abre como archivo local file:// (evita Error 153 de YouTube) -->
+          <div id="youtube-file-fallback" class="youtube-file-fallback hidden">
+            <img id="youtube-fallback-thumb" class="youtube-fallback-thumb" src="" alt="Vista previa de YouTube" />
+            <div class="youtube-fallback-overlay">
+              <a id="youtube-fallback-watch" href="#" target="_blank" rel="noopener noreferrer"
+                class="youtube-fallback-play-btn" title="Abrir video en YouTube">
+                ▶ VER VIDEO EN YOUTUBE
+              </a>
+              <p class="youtube-fallback-note">
+                Modo archivo local (<code>file://</code>): YouTube bloquea la reproducción incrustada sin servidor web (Error 153). Ábrelo con <strong>Live Server</strong> (<code>http://localhost</code>) o publícalo en la web para reproducirlo aquí dentro.
+              </p>
+              <button type="button" id="youtube-force-embed-btn" class="youtube-fallback-try-btn">
+                Probar reproductor incrustado de todos modos
+              </button>
+            </div>
+          </div>
+
+          <div class="video-overlay-badge" id="video-overlay-badge">VISOR DE VIDEOS • HD</div>
+        </div>
+
+        <!-- Barra para insertar o cambiar URL de YouTube -->
+        <form class="video-youtube-bar" id="youtube-url-form" novalidate>
+          <div class="youtube-bar-header">
+            <label for="youtube-url-input" class="youtube-bar-label">
+              <span class="youtube-badge-icon" aria-hidden="true">▶</span>
+              <span>INSERTAR VIDEO DE YOUTUBE</span>
+            </label>
+            <span class="youtube-bar-sub">Pega cualquier enlace de YouTube para cambiar el video</span>
+          </div>
+          <div class="youtube-input-group">
+            <div class="youtube-input-wrap">
+              <input type="url" id="youtube-url-input" class="youtube-url-input"
+                placeholder="https://www.youtube.com/watch?v=... o https://youtu.be/..."
+                autocomplete="off" spellcheck="false" inputmode="url"
+                aria-label="URL del video de YouTube" />
+              <button type="button" id="youtube-clear-btn" class="youtube-clear-btn hidden"
+                title="Limpiar enlace" aria-label="Limpiar enlace">&times;</button>
+            </div>
+            <div class="youtube-btn-group">
+              <button type="submit" class="btn btn-primary youtube-load-btn" id="youtube-load-btn">
+                INSERTAR VIDEO
+              </button>
+              <button type="button" class="btn btn-secondary youtube-reset-btn hidden" id="youtube-reset-btn"
+                title="Volver al spot original">
+                ↺ ORIGINAL
+              </button>
+            </div>
+          </div>
+          <p class="youtube-url-hint" id="youtube-url-feedback" role="status" aria-live="polite">
+            Compatible con enlaces normales, <code>youtu.be</code>, Shorts o ID del video. Se guarda automáticamente.
+          </p>
+        </form>
+
+        <div class="video-meta-bar">
+          <div class="video-info">
+            <span class="video-status-dot" id="video-status-dot"></span>
+            <strong id="video-meta-title">VISOR DE VIDEOS ICONIC</strong>
+            <span class="video-duration" id="video-meta-duration">0:15 / 4K ProRes</span>
+          </div>
+          <div class="video-actions">
+            <input type="file" id="video-file-input" accept="video/*" style="display: none;" />
+            <button type="button" class="btn btn-secondary video-upload-btn" id="video-upload-btn"
+              title="Cargar y reproducir cualquier video desde tu dispositivo">
+              📁 CARGAR MI VIDEO
+            </button>
+            <button type="button" class="btn btn-secondary video-play-btn" id="video-custom-play-btn">
+              ▶ REPRODUCIR SPOT
+            </button>
+            <a href="#" target="_blank" rel="noopener noreferrer"
+              class="btn btn-secondary video-yt-external-btn hidden" id="video-yt-external-btn"
+              title="Abrir este video directamente en YouTube">
+              ↗ VER EN YOUTUBE
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.2 COMPLEMENTO DE CONTENIDOS: ACORDEÓN DE PREGUNTAS FRECUENTES -->
+    <section class="section-container faq-section" id="faq">
+      <div class="section-header text-center">
+        <span class="section-subtitle">INFORMACIÓN & SOPORTE</span>
+        <h2 class="section-title">PREGUNTAS FRECUENTES</h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="faq-accordion-container">
+        <details class="faq-item" open>
+          <summary class="faq-question">
+            <span>¿Qué tipo de tela y gramaje utilizan en las prendas?</span>
+            <span class="faq-chevron">&darr;</span>
+          </summary>
+          <div class="faq-answer">
+            <p>Trabajamos exclusivamente con algodón peinado pesado (Heavyweight) de 260g para poleras y felpa de 420g a
+              450g para hoodies. Esto garantiza una caída estructurada y durabilidad extrema lavado tras lavado.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-question">
+            <span>¿Cuánto tardan los envíos en República Dominicana?</span>
+            <span class="faq-chevron">&darr;</span>
+          </summary>
+          <div class="faq-answer">
+            <p>Los envíos en Santo Domingo y Santiago se entregan en 24 a 48 horas laborables. Para el resto del país,
+              entre 48 y 72 horas con número de seguimiento directo.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-question">
+            <span>¿Cómo elijo mi talla adecuada para el calce oversized?</span>
+            <span class="faq-chevron">&darr;</span>
+          </summary>
+          <div class="faq-answer">
+            <p>Nuestras prendas ya vienen con corte boxy/oversized incorporado. Te recomendamos pedir tu talla habitual
+              para un fit holgado moderno, o una talla menos si prefieres un ajuste más clásico.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 5. SECCIÓN DE RESEÑAS Y TESTIMONIOS (SOCIAL PROOF) -->
+    <section class="reviews-section">
+      <div class="section-header text-center">
+        <span class="section-subtitle">OPINIONES VERIFICADAS</span>
+        <h2 class="section-title">LO QUE DICE LA COMUNIDAD</h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div>
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">
+              "El gramaje de 420g del Hoodie Fall es una locura de pesado. Mantiene la forma oversized sin caerse. La
+              mejor compra de streetwear dominicano."
+            </p>
+          </div>
+          <div class="review-author-box">
+            <div>
+              <div class="review-author-name">Matías Valenzuela</div>
+              <div class="review-product-bought">Compró: Hoodie "FALL" (Talla L)</div>
+            </div>
+            <span class="verified-tag">✓ Verificado</span>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div>
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">
+              "Los cargos Shadow tienen ripstop grueso militar de verdad y los bolsillos son 100% funcionales. El
+              envío llegó a Santiago en 24 horas."
+            </p>
+          </div>
+          <div class="review-author-box">
+            <div>
+              <div class="review-author-name">Ignacio Retamal</div>
+              <div class="review-product-bought">Compró: Cargo "Shadow" (Talla M)</div>
+            </div>
+            <span class="verified-tag">✓ Verificado</span>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div>
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">
+              "El corte boxy fit de las poleras es exactamente el calce que buscaba. El detalle del empaque negro con
+              stickers personalizados es 10/10."
+            </p>
+          </div>
+          <div class="review-author-box">
+            <div>
+              <div class="review-author-name">Camila Silva</div>
+              <div class="review-product-bought">Compró: Polera "Raw Black" (Talla M)</div>
+            </div>
+            <span class="verified-tag">✓ Verificado</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SECCIÓN COMUNIDAD INSTAGRAM -->
+    <section class="community-section">
+      <span class="section-subtitle">CULTURA URBANA</span>
+      <h2 class="section-title">@ICONIC.STREETWEAR</h2>
+      <div class="title-underline"></div>
+      <p style="color: #8c8ca5; max-width: 500px; margin: 12px auto 0;">
+        Etiquétanos en tus fotos con el hashtag <strong>#ICONICGANG</strong> para aparecer en nuestra galería oficial.
+      </p>
+
+      <div class="community-grid">
+        <div class="community-card">
+          <img src="https://cdn.jsdelivr.net/npm/emoji-datasource-apple@15.0.1/img/apple/64/1f525.png" alt="Flame"
+            class="apple-icon-lg" />
+          <span class="community-tag">#ICONICGANG</span>
+        </div>
+        <div class="community-card">
+          <img src="https://cdn.jsdelivr.net/npm/emoji-datasource-apple@15.0.1/img/apple/64/26a1.png" alt="Zap"
+            class="apple-icon-lg" />
+          <span class="community-tag">#STREETWEARRD</span>
+        </div>
+        <div class="community-card">
+          <img src="https://cdn.jsdelivr.net/npm/emoji-datasource-apple@15.0.1/img/apple/64/1f4a3.png" alt="Bomb"
+            class="apple-icon-lg" />
+          <span class="community-tag">#OVERSIZEDCULTURE</span>
+        </div>
+        <div class="community-card">
+          <img src="https://cdn.jsdelivr.net/npm/emoji-datasource-apple@15.0.1/img/apple/64/2728.png" alt="Sparkles"
+            class="apple-icon-lg" />
+          <span class="community-tag">#FALLCOLLECTION</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- MODAL VISTA DETALLADA DE PRODUCTO (QUICK VIEW) -->
+  <div id="product-modal" class="product-modal-overlay hidden">
+    <div class="product-modal-container">
+      <button class="modal-close-btn" id="modal-close-btn" title="Cerrar">&times;</button>
+
+      <div class="modal-grid">
+        <!-- Columna Izquierda: Imagen de Prenda con Galería Interactiva -->
+        <div class="modal-visual-col hoodie-bg" id="modal-visual-container">
+          <div class="modal-gallery-container" id="modal-gallery-container">
+            <div class="modal-img-stage">
+              <button type="button" class="gallery-nav-btn prev-btn hidden" id="modal-gallery-prev"
+                aria-label="Foto anterior" title="Foto anterior">&#10094;</button>
+              <img src="../assets/hoodie-fall.png" alt="Producto" id="modal-img" class="modal-product-img" />
+              <button type="button" class="gallery-nav-btn next-btn hidden" id="modal-gallery-next"
+                aria-label="Siguiente foto" title="Siguiente foto">&#10095;</button>
+              <div class="modal-photo-counter hidden" id="modal-photo-counter">1 / 6</div>
+              <button type="button" class="modal-zoom-btn" id="modal-zoom-btn"
+                title="Ampliar a pantalla completa (Lightbox HD)">🔍 Ampliar</button>
+            </div>
+            <div class="modal-photo-caption hidden" id="modal-photo-caption"></div>
+            <!-- Tira de miniaturas en orden estricto (1 a 6) -->
+            <div class="modal-thumbnails-strip hidden" id="modal-thumbnails-strip"></div>
+          </div>
+        </div>
+
+        <!-- Columna Derecha: Detalle & Selección -->
+        <div class="modal-info-col">
+          <span id="modal-category" class="modal-category-badge">HOODIES</span>
+          <h2 id="modal-title" class="modal-title">HOODIE "FALL" ICARUS</h2>
+
+          <div class="modal-price-row">
+            <span id="modal-price" class="modal-price">RD$ 3,250</span>
+            <span class="modal-stock-badge">✓ EN STOCK</span>
+          </div>
+
+          <p id="modal-desc" class="modal-desc">
+            Confeccionado en algodón Heavyweight de 420g con silueta oversized streetwear y estampado gráfico exclusivo
+            Icarus.
+          </p>
+
+          <hr class="modal-divider" />
+
+          <!-- Selección de Color -->
+          <div class="modal-option-group">
+            <label class="option-label">COLOR: <span id="selected-color-name"
+                class="option-selected-val">Negro</span></label>
+            <div class="color-options" id="color-options-container"></div>
+          </div>
+
+          <!-- Selección de Talla -->
+          <div class="modal-option-group">
+            <div class="option-label-row">
+              <label class="option-label">TALLA: <span id="selected-size-name"
+                  class="option-selected-val">M</span></label>
+            </div>
+            <div class="size-options" id="size-options-container"></div>
+          </div>
+
+          <!-- Cantidad y Botón Añadir al Carrito -->
+          <div class="modal-actions-row">
+            <div class="quantity-selector">
+              <button type="button" class="qty-btn" id="qty-minus">-</button>
+              <span id="qty-val" class="qty-val">1</span>
+              <button type="button" class="qty-btn" id="qty-plus">+</button>
+            </div>
+            <button type="button" class="btn btn-primary modal-add-cart-btn" id="modal-add-cart-btn">
+              AÑADIR AL CARRITO <img
+                src="https://cdn.jsdelivr.net/npm/emoji-datasource-apple@15.0.1/img/apple/64/1f6d2.png" alt="Carrito"
+                class="apple-icon-sm" />
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NOTIFICACIÓN TOAST -->
+  <div id="cart-toast" class="cart-toast"></div>
+
+  <!-- FOOTER -->
+  <footer class="main-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <img src="../assets/logo.jpg" alt="ICONIC Logo" class="footer-logo" />
+        <p>ICONIC — Marca de Moda Urbana & Streetwear Exclusivo.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="home.html">Inicio</a></li>
+          <li><a href="catalogo.html">Catálogo</a></li>
+          <li><a href="drops.html">Drops</a></li>
+          <li><a href="quienes-somos.html">Quiénes Somos</a></li>
+          <li><a href="mis-pedidos.html">Mis Pedidos</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-info">
+        <h4>Información</h4>
+        <p>© 2026 ICONIC. Todos los derechos reservados.</p>
+        <p>Diseñado para la cultura urbana • República Dominicana 🇩🇴</p>
+        <p style="margin-top: 10px;">
+          <a href="#visor-hd" class="footer-debug-link open-lightbox-trigger">🖼️ Visor de Fotos HD</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/supabase-config.js?v=6.3"></script>
+  <script src="../js/app.js?v=6.3"></script>
+</body>
+
+</html>

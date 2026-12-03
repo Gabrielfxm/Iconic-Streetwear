@@ -1,0 +1,14 @@
+# Archivos temporales del sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs y variables privadas locales
+*.log
+.env
+.env.*
+
+# Cache temporal de herramientas
+.netlify/
+supabase/.temp/
+node_modules/
